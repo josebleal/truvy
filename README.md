@@ -1,73 +1,50 @@
-# Welcome to your Lovable project
+<div align="center">
 
-## Project info
+# TruVy
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Verify once. Use anywhere. Portable, privacy first identity credentials for global finance.**
 
-## How can I edit this code?
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-truvy.lovable.app-00ff88?style=for-the-badge)](https://truvy.lovable.app)
+[![Backend](https://img.shields.io/badge/Backend-truvy--kyc--passport-blueviolet?style=for-the-badge)](https://github.com/josebleal/truvy-kyc-passport)
+![Award](https://img.shields.io/badge/Code%20%26%20Croak-2nd%20place-gold?style=for-the-badge)
 
-There are several ways of editing your application.
+</div>
 
-**Use Lovable**
+![TruVy home page](docs/screenshots/home.png)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## About
 
-Changes made via Lovable will be committed automatically to this repo.
+Every time someone opens a bank account, they upload their passport and repeat KYC from scratch, even if another bank verified them months ago. TruVy lets a person verify once with a trusted issuer and then share a signed credential with any bank, without ever sending raw documents.
 
-**Use your preferred IDE**
+This repo is the **web app**. The credential API (RSA signed JWTs, document extraction, sanctions screening) lives in [truvy-kyc-passport](https://github.com/josebleal/truvy-kyc-passport).
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Built in 36 hours at Crebit's **Code & Croak** hackathon (March 2026), where our team placed **2nd** with all six backend tests passing in the live demo.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Features
 
-Follow these steps:
+* **Verify:** upload an ID; document fields are extracted automatically
+* **Credential:** receive a cryptographically signed identity credential
+* **Wallet:** store the credential and add it to Apple Wallet
+* **Share:** prove only what a bank needs (such as age or sanctions status) and open an account in minutes
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Tech stack
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+| Layer | Tools |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, Tailwind CSS, shadcn/ui |
+| Backend | Node.js and Express on Railway ([repo](https://github.com/josebleal/truvy-kyc-passport)) |
+| Crypto | RSA 2048 signed JWTs |
+| AI | Claude Vision for document extraction |
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Run locally
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+git clone https://github.com/josebleal/truvy.git
+cd truvy
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Author
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**José Guilherme Brol Leal** · [LinkedIn](https://www.linkedin.com/in/josebleal) · [josebleal.me](https://josebleal.me)
